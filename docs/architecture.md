@@ -4,9 +4,7 @@
 **Academic Program:** M.Sc. Software Systems (Semester V)  
 **Subject:** Big Data and Modern Databases  
 **Department:** Department of Applied Mathematics and Computational Sciences  
-
 ---
-
 ## 1. Executive Summary & Objective
 
 CyberWatch is an enterprise-grade big-data cybersecurity platform engineered to ingest high-throughput network flow telemetry, detect adversarial behaviors using distributed stream processing and machine learning, and persist forensic evidence across operational wide-column and analytical OLAP stores.
